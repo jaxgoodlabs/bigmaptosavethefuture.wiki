@@ -1,4 +1,4 @@
-# Welcome to the Big Map to Save the Future Project Wiki! 🚀
+# Welcome to the Big Map to Save the Future Wiki! 🚀
 Hey there, awesome contributor! 👋 We're thrilled to have you here at our project's wiki. This space is your go-to resource for all things project-related, and we encourage you to dive in, explore, and even lend a hand in shaping the documentation that helps our project thrive.
 
 ## What's the Wiki All About?
