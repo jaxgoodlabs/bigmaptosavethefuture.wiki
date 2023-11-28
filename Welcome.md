@@ -1,5 +1,5 @@
-# Welcome to Our Project Wiki! 🚀
-Hey there, awesome contributor! 👋 We're thrilled to have you here at our open-source project's wiki. This space is your go-to resource for all things project-related, and we encourage you to dive in, explore, and even lend a hand in shaping the documentation that helps our project thrive.
+# Welcome to the Big Map to Save the Future Project Wiki! 🚀
+Hey there, awesome contributor! 👋 We're thrilled to have you here at our project's wiki. This space is your go-to resource for all things project-related, and we encourage you to dive in, explore, and even lend a hand in shaping the documentation that helps our project thrive.
 
 ## What's the Wiki All About?
 Think of our wiki as the heart and soul of our project's knowledge hub. It's not your average encyclopedia; it's a living, breathing space that grows and evolves with the community. Here, we capture the wisdom, tips, and tricks that make working on our project a breeze.
