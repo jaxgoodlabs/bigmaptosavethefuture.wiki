@@ -4,7 +4,6 @@ Welcome to the documentation hub of our project! Clear and comprehensive documen
 ## Documentation Standards:
 ### Formatting:
 * Consistency is Key: Maintain a consistent format throughout the documentation to ensure readability.
-
 * Use Markdown: For consistency and ease of editing, we use Markdown for our documentation. Check out this [Markdown Guide](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) if you're not familiar.
 
 ### Storage:
