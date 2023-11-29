@@ -1,11 +1,11 @@
 # Frequently Asked Questions (FAQ)
-Welcome to our FAQ page! Here, we've compiled a list of common questions that contributors often ask. If you don't find the information you're looking for, feel free to reach out through our [communication channels](https://chat.openai.com/c/Quickstart-Guide.md#connect-with-others). Let's dive into the key questions and answers:
+Welcome to our FAQ page! Here, we've compiled a list of common questions that contributors often ask. If you don't find the information you're looking for, feel free to reach out through our [communication channels](). Let's dive into the key questions and answers:
 
 ## 1. What is the primary goal of this project?
 The main goal of our project is to develop a robust eco-restoration platform that leverages geospatial technologies to enhance community engagement and collaboration. We aim to create a powerful tool that integrates Esri products, such as ArcGIS Pro and ArcGIS Online, with a special focus on incorporating the Catalist workspace for community-driven initiatives.
 
 ## 2: How can I contribute if I'm not a coder or developer?
-Contributions go beyond coding! We welcome contributors with various skills, including design, documentation, testing, and community engagement. Check out our [Contribution Guidelines](https://chat.openai.com/c/Contribution-Guidelines.md) for ways you can get involved.
+Contributions go beyond coding! We welcome contributors with various skills, including design, documentation, testing, and community engagement. Check out our [Contribution Guidelines]() for ways you can get involved.
 
 ## 3: What is the Catalist workspace, and how does it fit into the project?
 The Catalist workspace is a dynamic platform that facilitates community connections and initiatives. In our project, we are actively working on integrating the Catalist workspace to enhance collaborative efforts, community engagement, and the overall impact of our eco-restoration initiatives.
