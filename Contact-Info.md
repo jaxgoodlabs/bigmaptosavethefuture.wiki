@@ -14,7 +14,6 @@ GitHub: [Technical Lead's GitHub Username]
 ## Community Manager:
 Name: [Community Manager's Name]
 Email: [Community Manager's Email]
-Slack: [Community Manager's Slack Username]
-Discord: [Community Manager's Discord Username]
+GitHub: [Community Manager's GitHub Username]
 
 Feel free to reach out to the relevant contact based on your inquiry. Whether it's about technical details, community engagement, or project leadership, we're here to assist you. Your questions, suggestions, and feedback are important to us, so don't hesitate to drop us a line!
